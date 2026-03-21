@@ -1,2 +1,3 @@
-# ultra-social-platform-ex0s
-Automated issue comment bot repository
+# Ultra Social Platform Ex0S
+
+Automated issue comment bot repository.
